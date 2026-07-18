@@ -1,0 +1,55 @@
+{
+  "name": "Smit Parekh's PDF Factory",
+  "short_name": "PDF Factory",
+  "description": "Client-side PDF merge, split, and compression toolkit with offline support.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "orientation": "any",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Merge PDFs",
+      "short_name": "Merge",
+      "description": "Open the merge and rearrange tool.",
+      "url": "./index.html#merge"
+    },
+    {
+      "name": "Compress PDF",
+      "short_name": "Compress",
+      "description": "Open the PDF shrinker tool.",
+      "url": "./index.html#shrink"
+    },
+    {
+      "name": "Split PDF",
+      "short_name": "Split",
+      "description": "Open the split by range tool.",
+      "url": "./index.html#split"
+    }
+  ]
+}
